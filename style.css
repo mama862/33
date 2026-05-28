@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  padding: 40px;
+  color: #111;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: gray;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+/* MAIN GRID */
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.main-news img {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.main-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.title h2 {
+  font-size: 52px;
+  line-height: 1;
+}
+
+.description p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 14px 30px;
+  border: none;
+  background: #f15d51;
+  color: white;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: black;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  background: #00001a;
+  color: white;
+  padding: 30px;
+}
+
+.sidebar h2 {
+  color: orange;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.news-item {
+  padding: 20px 0;
+  border-bottom: 1px solid gray;
+}
+
+.news-item:last-child {
+  border-bottom: none;
+}
+
+.news-item h3 {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.news-item h3:hover {
+  color: orange;
+}
+
+.news-item p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+/* BOTTOM NEWS */
+
+.bottom-news {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+}
+
+.card img {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card span {
+  font-size: 32px;
+  color: #f15d51;
+  font-weight: bold;
+}
+
+.card h3 {
+  margin: 10px 0;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card h3:hover {
+  color: #f15d51;
+}
+
+.card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-text {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-news {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .title h2 {
+    font-size: 40px;
+  }
+
+}
